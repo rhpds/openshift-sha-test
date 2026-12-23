@@ -1,4 +1,4 @@
-# Mono repo for `{{ ph.repo_full_name }}`
+# Mono repo for `rhpds/openshift-sha-test`
 
 This repository is the Mono repo for an RHDP catalog item. Publishing House
 created it from the workspace template. The requester and the approved
@@ -24,7 +24,7 @@ The examples are starting points, not working items. Publishing House ships
 them as examples; it does not write your automation. Copy the one that fits
 and make it yours, or delete what you do not need. Files carry their own
 templating (Jinja, Helm, Ansible, AsciiDoc), which is left untouched;
-Publishing House substitutes `{{ ph.repo_full_name }}` in `AGENTS.md`,
+Publishing House substitutes `rhpds/openshift-sha-test` in `AGENTS.md`,
 `site.yml` and the example `values.yaml`/`galaxy.yml` at creation time.
 
 ## How to work

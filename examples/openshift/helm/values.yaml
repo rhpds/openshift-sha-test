@@ -6,7 +6,7 @@
 # ============================================================
 gitops:
   # Repository containing the component charts
-  repoUrl: "https://github.com/{{ ph.repo_full_name }}.git"
+  repoUrl: "https://github.com/rhpds/openshift-sha-test.git"
   revision: "main"
   basePath: "examples/openshift/helm"
 

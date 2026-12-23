@@ -1,7 +1,7 @@
 ---
 site:
   title: Showroom Lab
-  url: https://github.com/{{ ph.repo_full_name }}
+  url: https://github.com/rhpds/openshift-sha-test
   start_page: modules::index.adoc
 
 content:

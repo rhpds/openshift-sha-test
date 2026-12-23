@@ -15,8 +15,8 @@ tags:
   - rhel
   - rhdp
   - fieldcontent
-repository: https://github.com/{{ ph.repo_full_name }}
-issues: https://github.com/{{ ph.repo_full_name }}/issues
+repository: https://github.com/rhpds/openshift-sha-test
+issues: https://github.com/rhpds/openshift-sha-test/issues
 build_ignore:
   - .git
   - .gitignore

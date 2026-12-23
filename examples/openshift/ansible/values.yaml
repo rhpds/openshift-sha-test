@@ -17,7 +17,7 @@ namespace:
 ansible:
   repository:
     # IMPORTANT: Update this to point to YOUR playbook repository
-    url: "https://github.com/{{ ph.repo_full_name }}"
+    url: "https://github.com/rhpds/openshift-sha-test"
     branch: "main"
     # Path within the repo to the playbooks directory
     path: "examples/openshift/ansible/playbooks"
